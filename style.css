@@ -1,0 +1,21 @@
+#Container {
+    width: 600px;
+    height: 550px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#Grid {
+    display: grid;
+    grid-template-columns: repeat(10, 50px);
+    grid-template-rows: repeat(10, 50px);
+    gap: 5px;
+}
+
+.blocks {
+    border: 1px solid red;
+}
+
+#ScrollManipulator {
+    height: 10000px;
+}
