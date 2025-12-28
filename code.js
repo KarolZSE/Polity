@@ -16,25 +16,26 @@ let AllElements = [];
 let temp = 0;
 for (let i = 0; i < 1000; i++) {
     AllElements[i] = [];
-    for (let j = 0; j < 10; j++) {
+    for (let j = 0; j < 1000; j++) {
         temp++;
         AllElements[i][j] = temp;
     }
 } 
 
-let SCRL = 0;
+let ScTop = 0;
+let ScLeft = 0;
 const Container = document.getElementById('Container');
 Container.addEventListener('scroll', () => {
-    SCRL = Container.scrollTop;
+    ScTop = Container.scrollTop;
+    ScLeft = Container.scrollLeft;
     ShowElements();
-    console.log(SCRL / 50);
 });
 
 function ShowElements() {
     for (let i = 0; i < 10; i++) {
         for (let j = 0; j < 10; j++) {
-            Elements[i][j].style.transform = `translateY(${SCRL}px)`;
-            Elements[i][j].textContent = AllElements[i + Math.floor(SCRL / 50)][j];
+            Elements[i][j].style.transform = `translateX(${ScLeft}px) translateY(${ScTop}px)`;
+            Elements[i][j].textContent = AllElements[i + Math.round(ScTop / 50)][j + Math.round(ScLeft / 50)];
         }
     }
 }

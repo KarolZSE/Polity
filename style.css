@@ -1,8 +1,10 @@
 #Container {
-    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 570px;
     height: 550px;
     overflow-y: auto;
-    overflow-x: hidden;
+    overflow-x: auto;
 }
 
 #Grid {
@@ -17,5 +19,6 @@
 }
 
 #ScrollManipulator {
-    height: 10000px;
+    height: 49550px;
+    width: 49550px;
 }
